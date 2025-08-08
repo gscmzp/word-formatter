@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Case Summary Formatter</title>
+
+    <!-- Office JavaScript API -->
+    <script type="text/javascript" src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Your Add-in's code -->
+    <script type="text/javascript" src="taskpane.js"></script>
+</head>
+<body class="bg-gray-100 p-4 font-sans">
+    <div class="text-center">
+        <h1 class="text-xl font-semibold text-gray-800 mb-2">Case Summary Formatter</h1>
+        <p class="text-sm text-gray-600 mb-4">
+            Click the button below to clear the document and apply the standard case summary format.
+        </p>
+        <button id="formatButton" class="bg-blue-600 text-white font-bold py-2 px-4 rounded-lg shadow-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50">
+            Format Document
+        </button>
+    </div>
+</body>
+</html>
